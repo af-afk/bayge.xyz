@@ -1,0 +1,98 @@
+html {
+	background: #fff;
+}
+body {
+	max-width: 600px;
+	margin: 8px;
+	padding: 0;
+	background: #ffeed4e0;
+	color: #000;
+	font: 16px serif;
+}
+html {
+	background: #ffeed4e0;
+}
+body {
+	background: transparent;
+}
+div.document,
+div.documentwrapper,
+div.bodywrapper,
+div.body {
+	width: auto;
+	min-width: 0;
+	max-width: none;
+	margin: 0;
+	padding: 0;
+	float: none;
+	background: transparent;
+}
+div.body {
+	color: #000;
+	font: 16px serif;
+	overflow-wrap: break-word;
+}
+div.sphinxsidebar,
+div.related,
+div.footer {
+	display: none !important;
+}
+div.body h1, div.body h2, div.body h3, div.body h4 {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: #000;
+	font-family: serif;
+	font-weight: bold;
+}
+div.body h1 { font-size: 2em; margin: .67em 0; }
+div.body h2 { font-size: 1.5em; margin: .83em 0; }
+div.body h3 { font-size: 1.17em; margin: 1em 0; }
+div.body h4 { font-size: 1em; margin: 1.33em 0; }
+div.body p, div.body li {
+	line-height: normal;
+	text-align: left;
+}
+div.body p { margin: 1em 0; }
+div.body ul { margin: 1em 0; padding-left: 40px; }
+div.body li { margin: 0; padding: 0; }
+div.body li > p { margin: 0; }
+a, div.body a {
+	color: #0000ee;
+	text-decoration: underline;
+	border: 0;
+}
+a:visited, div.body a:visited { color: #551a8b; }
+a:hover, div.body a:hover { color: #0000ee; border: 0; }
+div.body h1 { display: block; }
+div.body h1 a, div.body h1 a:visited {
+	color: #000;
+	text-decoration: none;
+}
+div.body h1 + p { display: inline; }
+img.headshot {
+	display: block;
+	width: 200px;
+	max-width: calc(100% - 32px);
+	height: auto;
+	margin: 10px;
+	border: 6px solid #ffdeace0;
+	vertical-align: baseline;
+}
+@media print {
+	html, body { background: transparent; }
+	body { max-width: none; }
+	div.body h1, div.body h2, div.body h3, div.body h4 {
+		margin-top: 4px;
+		margin-bottom: 2px;
+	}
+	div.body h1 { font-size: 16px; }
+	div.body h2 { font-size: 15px; }
+	div.body h3 { font-size: 14px; }
+	div.body h4 { font-size: 13px; }
+	div.body ul { margin: 0; padding-left: 0; }
+	div.body p, div.body li { font-size: 14px; margin: 4px 0; }
+	div.body li { list-style: square; padding-bottom: 2px; }
+	div.body a { color: #000; }
+	.no-print { display: none !important; }
+}

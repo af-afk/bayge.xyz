@@ -1,0 +1,9 @@
+{% extends "!layout.html" %}
+
+{% block htmltitle %}
+{% if pagename == root_doc %}
+<title>{{ html_title|e }}</title>
+{% else %}
+{{ super() }}
+{% endif %}
+{% endblock %}
